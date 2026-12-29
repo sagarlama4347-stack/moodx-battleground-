@@ -13,33 +13,48 @@ body {
   background: #090909;
   color: white;
   font-family: Arial, sans-serif;
-  text-align: center;
 }
 header {
+  text-align: center;
   padding: 25px 10px;
   color: #f5bd35;
   border-bottom: 1px solid #a77b20;
 }
-h1 { font-size: 25px; }
-.hero { padding: 45px 15px; }
-.hero h2 { color: #f5bd35; }
+.hero {
+  text-align: center;
+  padding: 35px 15px;
+}
+h2 { color: #f5bd35; }
 .card {
   background: #171717;
   border: 1px solid #bd902c;
   border-radius: 12px;
-  padding: 25px;
+  padding: 20px;
   margin: 15px;
+  text-align: center;
 }
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  background: #292929;
+  color: white;
+  border: 1px solid #bd902c;
+  border-radius: 7px;
+}
+label { display: block; margin-top: 15px; }
 button {
   background: #e5ad2c;
-  color: #090909;
+  color: black;
+  padding: 13px 20px;
   border: none;
   border-radius: 7px;
-  padding: 13px 25px;
   font-weight: bold;
-  font-size: 16px;
+  margin-top: 18px;
+  width: 100%;
 }
 footer {
+  text-align: center;
   padding: 25px;
   color: #999;
 }
@@ -48,34 +63,64 @@ footer {
 <body>
 
 <header>
-  <h1>⚔ MOODX BATTLEGROUND</h1>
-  <p>NEPAL ESPORTS TOURNAMENT</p>
+<h1>⚔ MOODX BATTLEGROUND</h1>
+<p>NEPAL ESPORTS 🇳🇵</p>
 </header>
 
 <section class="hero">
-  <h2>WELCOME GAMERS 🇳🇵</h2>
-  <p>Play • Compete • Become Champion</p>
+<h2>WELCOME GAMERS!</h2>
+<p>PLAY • COMPETE • WIN</p>
 </section>
 
 <div class="card">
-  <h2>🔥 FREE FIRE</h2>
-  <p>Join Free Fire Tournaments</p>
-  <button onclick="alert('Free Fire Tournament Coming Soon!')">
-    VIEW TOURNAMENT
-  </button>
+<h2>🔥 FREE FIRE</h2>
+<p>Free Fire Tournament</p>
 </div>
 
 <div class="card">
-  <h2>🎮 PUBG MOBILE</h2>
-  <p>Join PUBG Mobile Tournaments</p>
-  <button onclick="alert('PUBG Tournament Coming Soon!')">
-    VIEW TOURNAMENT
-  </button>
+<h2>🎮 PUBG MOBILE</h2>
+<p>PUBG Mobile Tournament</p>
+</div>
+
+<div class="card">
+<h2>PLAYER REGISTRATION</h2>
+
+<form id="registerForm">
+
+<label>Player Name</label>
+<input type="text" placeholder="Your Name" required>
+
+<label>Game UID</label>
+<input type="text" placeholder="Your Game UID" required>
+
+<label>Select Game</label>
+<select required>
+<option value="">Choose Game</option>
+<option>Free Fire</option>
+<option>PUBG Mobile</option>
+</select>
+
+<label>Squad Name</label>
+<input type="text" placeholder="Squad Name">
+
+<label>WhatsApp Number</label>
+<input type="tel" placeholder="98XXXXXXXX" required>
+
+<button type="submit">REGISTER NOW</button>
+</form>
 </div>
 
 <footer>
-  © 2026 MOODX BATTLEGROUND NEPAL
+© 2026 MOODX BATTLEGROUND NEPAL
 </footer>
+
+<script>
+document.getElementById("registerForm")
+.addEventListener("submit", function(e) {
+e.preventDefault();
+alert("Registration Demo Successful!");
+});
+</script>
 
 </body>
 </html>
