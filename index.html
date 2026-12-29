@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,40 +7,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MOODX BATTLEGROUND NEPAL</title>
 <style>
+* { box-sizing: border-box; }
 body {
+  margin: 0;
   background: #090909;
   color: white;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
   text-align: center;
-  padding: 30px 15px;
 }
-h1 { color: #e8b94d; }
+header {
+  padding: 25px 10px;
+  color: #f5bd35;
+  border-bottom: 1px solid #a77b20;
+}
+h1 { font-size: 25px; }
+.hero { padding: 45px 15px; }
+.hero h2 { color: #f5bd35; }
 .card {
-  background: #1b1b1b;
+  background: #171717;
+  border: 1px solid #bd902c;
+  border-radius: 12px;
   padding: 25px;
-  border: 1px solid #e8b94d;
-  border-radius: 15px;
-  margin-top: 25px;
+  margin: 15px;
 }
 button {
-  background: #e8b94d;
-  padding: 13px 25px;
+  background: #e5ad2c;
+  color: #090909;
   border: none;
-  border-radius: 8px;
+  border-radius: 7px;
+  padding: 13px 25px;
   font-weight: bold;
+  font-size: 16px;
+}
+footer {
+  padding: 25px;
+  color: #999;
 }
 </style>
 </head>
 <body>
-<h1>🇳🇵 MOODX BATTLEGROUND</h1>
-<p>NEPAL GAMING TOURNAMENT</p>
+
+<header>
+  <h1>⚔ MOODX BATTLEGROUND</h1>
+  <p>NEPAL ESPORTS TOURNAMENT</p>
+</header>
+
+<section class="hero">
+  <h2>WELCOME GAMERS 🇳🇵</h2>
+  <p>Play • Compete • Become Champion</p>
+</section>
+
 <div class="card">
-<h2>WELCOME GAMER!</h2>
-<p>FREE FIRE | PUBG MOBILE</p>
-<button onclick="alert('Welcome to MOODX!')">
-JOIN TOURNAMENT
-</button>
+  <h2>🔥 FREE FIRE</h2>
+  <p>Join Free Fire Tournaments</p>
+  <button onclick="alert('Free Fire Tournament Coming Soon!')">
+    VIEW TOURNAMENT
+  </button>
 </div>
+
+<div class="card">
+  <h2>🎮 PUBG MOBILE</h2>
+  <p>Join PUBG Mobile Tournaments</p>
+  <button onclick="alert('PUBG Tournament Coming Soon!')">
+    VIEW TOURNAMENT
+  </button>
+</div>
+
+<footer>
+  © 2026 MOODX BATTLEGROUND NEPAL
+</footer>
+
 </body>
 </html>
-
