@@ -122,5 +122,26 @@ alert("Registration Demo Successful!");
 });
 </script>
 
-</body>
+<script type="module">
+  import { initializeApp } from
+    "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+
+  import { getFirestore } from
+    "https://www.gstatic.com/firebasejs/12.7.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDvoYzJh57Qb0kezWmCjmTBM972vQ3DlZg",
+    authDomain: "moodx-battleground-nepal.firebaseapp.com",
+    projectId: "moodx-battleground-nepal",
+    storageBucket: "moodx-battleground-nepal.firebasestorage.app",
+    messagingSenderId: "888168982483",
+    appId: "1:888168982483:web:5e7277a61bf596c5db3126",
+    measurementId: "G-311YVQMKN8"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  console.log("MOODX Firebase Connected!");
+</script></body>
 </html>
